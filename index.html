@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>David Nathan | Corretor de Imóveis - Cury Construtora</title>
+    <meta name="description" content="David Nathan - Corretor de imóveis da Cury Construtora. Especialista em ajudar você a encontrar o empreendimento perfeito. Fale comigo e realize o sonho da casa própria.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">
+                <div class="logo-mark">
+                    <span>DN</span>
+                </div>
+            </div>
+            <p class="preloader-text" id="preloaderText">PREPARANDO SUA JORNADA...</p>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <p class="progress-percent" id="progressPercent">0%</p>
+        </div>
+    </div>
+
+    <div class="bg-fixed" id="bgFixed"></div>
+    <div class="bg-overlay"></div>
+
+    <header class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#home" class="nav-brand">
+                <span class="nav-brand-mark">DN</span>
+                <span class="nav-brand-text">
+                    <span class="nav-brand-name">David Nathan</span>
+                    <span class="nav-brand-role">Corretor Cury</span>
+                </span>
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link">Início</a>
+                <a href="#sobre" class="nav-link">Sobre</a>
+                <a href="#empreendimentos" class="nav-link">Empreendimentos</a>
+                <a href="#diferenciais" class="nav-link">Diferenciais</a>
+                <a href="#depoimentos" class="nav-link">Depoimentos</a>
+                <a href="#contato" class="nav-link nav-link-cta">Fale Comigo</a>
+            </nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-inner">
+                <div class="hero-badge fade-in-up">
+                    <span class="hero-badge-dot"></span>
+                    Cury Construtora • Corretor Oficial
+                </div>
+                <h1 class="hero-title fade-in-up">
+                    Realize o sonho do<br>
+                    <span class="hero-title-accent">seu imóvel</span>
+                </h1>
+                <p class="hero-sub fade-in-up">
+                    Sou David Nathan, corretor de imóveis da Cury Construtora.
+                    Te ajudo a encontrar o empreendimento perfeito, com as melhores condições
+                    de financiamento e atendimento de ponta a ponta.
+                </p>
+                <div class="hero-actions fade-in-up">
+                    <a href="#contato" class="btn btn-primary">
+                        Quero ser atendido
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="#empreendimentos" class="btn btn-ghost">
+                        Ver empreendimentos
+                    </a>
+                </div>
+                <div class="hero-stats fade-in-up">
+                    <div class="hero-stat">
+                        <span class="hero-stat-num">+50</span>
+                        <span class="hero-stat-label">Famílias atendidas</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-num">100%</span>
+                        <span class="hero-stat-label">Atendimento dedicado</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="hero-stat-num">Cury</span>
+                        <span class="hero-stat-label">Construtora parceira</span>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-hint">
+                <span>Role para explorar</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </div>
+        </section>
+
+        <section id="sobre" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-tag">Sobre mim</span>
+                    <h2 class="section-title">Mais que um corretor, um parceiro para a sua decisão</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-photo animate-on-scroll">
+                        <div class="about-photo-frame">
+                            <img src="imagens/perfil.jpeg" alt="David Nathan, corretor de imóveis" class="about-img" onerror="this.style.display='none'; this.parentElement.classList.add('no-img');">
+                            <div class="about-photo-fallback">
+                                <span>DN</span>
+                            </div>
+                        </div>
+                        <div class="about-photo-badge">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            Corretor oficial Cury
+                        </div>
+                    </div>
+                    <div class="about-content animate-on-scroll">
+                        <p class="about-lead">
+                            Olá! Eu sou o David Nathan, corretor de imóveis da Cury Construtora.
+                            Acredito que comprar um imóvel é uma das decisões mais importantes da vida —
+                            e merece acompanhamento de quem realmente se importa.
+                        </p>
+                        <p class="about-text">
+                            Trabalho guiando cada cliente por todo o processo: da escolha do empreendimento
+                            à simulação de financiamento, passando por documentação e entrega das chaves.
+                            Minha missão é transformar um momento que pode ser complexo em uma experiência
+                            clara, segura e humana.
+                        </p>
+                        <div class="about-highlights">
+                            <div class="about-highlight">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                                <span>Acompanhamento completo do início ao fim</span>
+                            </div>
+                            <div class="about-highlight">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                                <span>Simulação de financiamento sem complicação</span>
+                            </div>
+                            <div class="about-highlight">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                                <span>Atendimento próximo, honesto e transparente</span>
+                            </div>
+                        </div>
+                        <a href="#contato" class="btn btn-primary btn-sm">
+                            Vamos conversar
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="empreendimentos" class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-tag">Empreendimentos</span>
+                    <h2 class="section-title">Conheça os empreendimentos Cury</h2>
+                    <p class="section-desc">Imóveis com localização privilegiada, acabamento de qualidade e condições que cabem no seu bolso. Toque em um empreendimento para me chamar e saber mais.</p>
+                </div>
+                <div class="projects-grid" id="projectsGrid"></div>
+            </div>
+        </section>
+
+        <section id="diferenciais" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-tag">Por que comprar comigo</span>
+                    <h2 class="section-title">Diferenciais que fazem a sua jornada valer a pena</h2>
+                </div>
+                <div class="differentials-grid" id="differentialsGrid"></div>
+            </div>
+        </section>
+
+        <section id="depoimentos" class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-tag">Depoimentos</span>
+                    <h2 class="section-title">O que dizem quem já realizou o sonho</h2>
+                </div>
+                <div class="testimonials" id="testimonialsGrid"></div>
+            </div>
+        </section>
+
+        <section id="contato" class="section contact-section">
+            <div class="container">
+                <div class="contact-card contact-card-centered">
+                    <span class="section-tag section-tag-light">Fale comigo</span>
+                    <h2 class="section-title section-title-light">Vamos encontrar o seu próximo lar</h2>
+                    <p class="section-desc section-desc-light">
+                        Escolha o canal e me chame agora. Atendimento rápido, sem enrolação.
+                    </p>
+                    <div class="contact-channels contact-channels-centered">
+                        <a href="https://wa.me/5511981630388" target="_blank" rel="noopener" class="contact-channel contact-channel-large">
+                            <span class="contact-channel-icon contact-channel-icon-wa">
+                                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.71.306 1.263.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.247-.694.247-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                            </span>
+                            <span class="contact-channel-body">
+                                <span class="contact-channel-label">WhatsApp</span>
+                                <span class="contact-channel-value">Clique e fale agora</span>
+                            </span>
+                            <svg class="contact-channel-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                        </a>
+                        <a href="https://www.instagram.com/surfistadacury" target="_blank" rel="noopener" class="contact-channel contact-channel-large">
+                            <span class="contact-channel-icon contact-channel-icon-ig">
+                                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                            </span>
+                            <span class="contact-channel-body">
+                                <span class="contact-channel-label">Instagram</span>
+                                <span class="contact-channel-value">@surfistadacury</span>
+                            </span>
+                            <svg class="contact-channel-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="container footer-inner">
+                <div class="footer-brand">
+                    <div>
+                        <span class="footer-name">Surfista</span>
+                        <span class="footer-role">Corretor de imóveis • Cury Construtora</span>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <a href="#sobre">Sobre</a>
+                    <a href="#empreendimentos">Empreendimentos</a>
+                    <a href="#contato">Contato</a>
+                </div>
+                <p class="footer-copy">© 2025 Surfista. Todos os direitos reservados.</p>
+            </div>
+        </footer>
+
+        <a href="https://wa.me/5511981630388" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Falar no WhatsApp">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.71.306 1.263.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.247-.694.247-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+        </a>
+    </main>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
